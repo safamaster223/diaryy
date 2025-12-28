@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styleAl.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">💗 Our Diary</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">Tentang Kita</a></li>
+                <li><a href="puput.html">Tentang Puput</a></li>
+                <li><a href="al.html">Tentang Al</a></li>
+                <li><a href="auth/login.php">Privasi</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <h2>Hay Aku Puput</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem laudantium sint quae? Qui mollitia illo culpa deleniti quas odio itaque?</p>
+
+    <div class="about">
+        <p>100% haus perhatian, 100% turu, 1000% with u @al kunci inggris</p>
+    </div>
+
+    <section class="sisi">
+        <h2>makanan kesukaan</h2>
+        <div class="flex">
+            <div class="card">
+                    <img src="" alt="">
+                    <p>nasi padang</p>
+            </div>
+            <div class="card">
+                    <img src="" alt="">
+                    <p>nasi padang</p>
+            </div>
+            <div class="card">
+                    <img src="" alt="">
+                    <p>nasi padang</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="sisi">
+        <h2>My PLaylist Gwe</h2>
+        <div class="flex">
+            <div class="card">
+                    <img src="" alt="">
+                    <p>About You - 1975</p>
+                    <a href="">Klik Link</a>
+            </div>
+            <div class="card">
+                    <img src="" alt="">
+                    <p>nasi padang</p>
+                    <a href="">Klik Link</a>
+            </div>
+            <div class="card">
+                    <img src="" alt="">
+                    <p>nasi padang</p>
+                    <a href="">Klik Link</a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+window.addEventListener("scroll", () => {
+    const cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+        const windowHeight = window.innerHeight;
+        const cardTop = card.getBoundingClientRect().top;
+
+        if (cardTop < windowHeight - 100) {
+            card.classList.add("active");
+        }
+    });
+});
+</script>
+
+
+</body>
+</html>

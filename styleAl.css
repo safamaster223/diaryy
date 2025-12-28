@@ -1,0 +1,118 @@
+/* GLOBAL */
+body {
+    background: linear-gradient(135deg, #fff, #ffe6f2);
+    color: #333;
+}
+
+/* JUDUL UTAMA */
+h2 {
+    text-align: center;
+    margin-top: 60px;
+    color: #ff5fa2;
+    font-size: 32px;
+    animation: fadeUp 1s ease;
+}
+
+body > p {
+    width: 70%;
+    margin: 20px auto 40px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ABOUT */
+.about {
+    width: 70%;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(255, 95, 162, 0.25);
+    text-align: center;
+    font-weight: 500;
+    animation: fadeUp 1.2s ease;
+}
+
+/* SECTION */
+.sisi {
+    padding: 80px 0;
+}
+
+.sisi h2 {
+    margin-bottom: 40px;
+}
+
+/* FLEX CARD */
+.flex {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+    background: white;
+    width: 260px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(255, 95, 162, 0.25);
+    text-align: center;
+    transition: 0.4s;
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+.card.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 25px 45px rgba(255, 95, 162, 0.4);
+}
+
+/* CARD IMAGE */
+.card img {
+    width: 160px;
+    height: 160px;
+    background: #ffd1e8;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+/* CARD TEXT */
+.card p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* LINK */
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    background: #ff5fa2;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.card a:hover {
+    background: #ff2f8e;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
